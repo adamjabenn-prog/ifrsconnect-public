@@ -1,52 +1,42 @@
-# IFRS Connect - IFRS 16 Lease Accounting Calculator
+# IFRS Connect · IFRS 16 lease calculator
 
-[IFRS Connect](https://ifrsconnect.com/ifrs16calculator) is a cloud-based IFRS 16 calculator for finance teams, accountants and auditors who need lease liability schedules, right-of-use asset schedules, depreciation, interest and journal outputs without maintaining complex spreadsheets.
+[Calculate a lease for free](https://ifrsconnect.com/ifrs16calculator) · [See the sample Excel workbook](https://ifrsconnect.com/ifrs-16-excel) · [Check the worked examples](https://ifrsconnect.com/proof)
 
-This public repository documents the product surface for IFRS Connect. The proprietary calculation engine and application source code are kept private.
+[![IFRS Connect lease calculator](https://ifrsconnect.com/assets/share/ifrs16calculator.960db0aa96.jpg)](https://ifrsconnect.com/ifrs16calculator)
 
-## Try the IFRS 16 calculator
+Enter your lease dates, rent, payment timing and discount rate. See the full lease liability schedule as you type, or the expense schedule for an exempt lease. You can switch between calendar month ends and lease periods without creating an account.
 
-Use the live [IFRS 16 calculator](https://ifrsconnect.com/ifrs16calculator) to enter lease details and generate supported IFRS 16 / AASB 16 lessee outputs. The calculator is free to start with no sign-up required. Excel export and full working-paper outputs are available on Pro plans.
+## Try a three-year lease
 
-## What it calculates
+Use a lease from 1 January 2026 to 31 December 2028. Enter US$1,000 a month in arrears, a 6% effective annual discount rate, no ownership transfer and no other adjustments.
 
-For supported workflows, IFRS Connect generates:
+| First month | USD |
+| --- | ---: |
+| Opening lease liability | 32,948.96 |
+| Interest | 160.38 |
+| Payment | (1,000.00) |
+| Closing lease liability | 32,109.34 |
 
-- Lease liability schedule with opening balance, interest, payments and closing balance
-- Right-of-use asset schedule and depreciation by period
-- Journal entries for lease liability, interest, payments and depreciation
-- CPI / indexation remeasurement outputs
-- Scoped lease modification and term-extension workflows
-- Rent-free period, lease incentive, initial direct cost and restoration provision inputs
-- Audit-ready Excel export on supported plans
+For a guided walkthrough, [follow an office lease from commencement to the final payment](https://ifrsconnect.com/ifrs-16-example-office-lease). You can also model rent reviews, incentives, rent-free periods and changes to an existing lease. Check the [methodology and limits](https://ifrsconnect.com/methodology) before applying the results to your contract.
 
-## Calculation methodology
+## When you need the Excel workbook
 
-The calculator is designed around deterministic, reconciliation-focused logic so the same supported inputs are processed consistently. The public methodology explains the calculation approach, supported workflow limits and review controls:
+| Option | What you get | Price in USD |
+| --- | --- | ---: |
+| Calculator | Full on-screen schedule and previews of applicable journals and asset figures | Free |
+| One workbook | Schedules, month-end journals and checks for your lease. No subscription or account required. | $19 once |
+| Pro | A workbook for every lease you calculate | $29/month |
+| Premium | Pro plus saved leases, version history, a disclosure note and year-end reporting | $39/month |
 
-- [IFRS 16 calculation methodology](https://ifrsconnect.com/methodology)
-- [IFRS 16 calculator guide](https://ifrsconnect.com/ifrs-16-calculator)
+[Compare plans](https://ifrsconnect.com/pricing) · [Explore the working papers](https://ifrsconnect.com/ifrs-16-working-papers)
 
-IFRS Connect is a general-purpose software tool. It does not provide accounting advice, legal advice or a substitute for professional judgement where lease facts fall outside the supported automated scope.
+## Local examples
 
-## Working papers and Excel export
+[Australia · AASB 16](https://ifrsconnect.com/aasb-16-calculator) · [New Zealand · NZ IFRS 16](https://ifrsconnect.com/nz-ifrs-16-calculator) · [India · Ind AS 116](https://ifrsconnect.com/ind-as-116-calculator)
 
-For audit and month-end review, IFRS Connect can export structured Excel working papers with liability, ROU asset and journal outputs on supported plans:
+## About this repository
 
-- [IFRS 16 working papers](https://ifrsconnect.com/ifrs-16-working-papers)
-
-## Built for
-
-- Finance teams managing lease portfolios under IFRS 16 or AASB 16
-- Accountants preparing repeatable lease schedules and month-end journals
-- Auditors reviewing lessee calculations and supporting working papers
-- Controllers replacing fragile lease accounting spreadsheets with a browser-based workflow
-
-## Repository boundary
-
-This repository is a public product profile and backlink surface for IFRS Connect. It intentionally does not contain the proprietary calculator source code, export engine or private validation suite.
-
-Calculation engine and application code are proprietary.
+This public repository contains supporting resources for IFRS Connect. The application, calculation engine, Excel export code and validation suite are proprietary. IFRS Connect provides calculation tools for lessees. Review the assumptions and results with your adviser where needed.
 
 ## Exchange rate data
 
