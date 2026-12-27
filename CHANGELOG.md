@@ -4,7 +4,7 @@ The newest changes first. [The full changelog](https://ifrsconnect.com/changelog
 
 ## 27 December 2026
 
-- Quick start: type the monthly rent, the months and the rate, and the schedule stands there. What the calculator assumed is written beside it, and every answer can be changed.
+- Quick start: type the rent, the length of the lease and the rate, choose the currency and how the rent is paid, and the schedule stands there. What the calculator assumed is written beside it, and every answer can be changed.
 - For a lease in pounds or euros, the Excel workbook can now name the paragraphs of FRS 102 (UK and Ireland) instead of IFRS 16. The figures are the same calculation. Both free UK examples show it.
 - Rent can now be paid every six months.
 - A landlord’s contribution received later in the lease no longer stops most of these leases from being bought as a workbook.
