@@ -2,6 +2,11 @@
 
 The newest changes first. [The full changelog](https://ifrsconnect.com/changelog) has every change and correction, with the details.
 
+## 28 December 2026
+
+- Beside your own result you now see the workbook’s year summary with your first year filled in, and the checks the workbook makes on itself.
+- The calculator’s scripts are much smaller, so the page is ready sooner on a phone.
+
 ## 27 December 2026
 
 - Quick start: type the rent, the length of the lease and the rate, choose the currency and how the rent is paid, and the schedule stands there. What the calculator assumed is written beside it, and every answer can be changed.
