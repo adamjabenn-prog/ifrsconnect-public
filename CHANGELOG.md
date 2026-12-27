@@ -4,6 +4,8 @@ The newest changes first. [The full changelog](https://ifrsconnect.com/changelog
 
 ## 27 December 2026
 
+- Rent can now be paid every six months.
+- A landlord’s contribution received later in the lease no longer stops most of these leases from being bought as a workbook.
 - When a lease with yearly rent amounts and an index review is made longer, the added years now follow the amounts you entered. Faults in the last day of a lease and in the rent days after a change are mended, and more leases can be bought as a workbook.
 - Rent can fall on dates of its own: the usual English quarter days, the last day of the month, or the 1st of the month for a lease that starts later in the month.
 - A box for a lease that was already running when you move to the new FRS 102 rules or to IFRS 16.
