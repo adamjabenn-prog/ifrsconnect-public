@@ -4,6 +4,7 @@ The newest changes first. [The full changelog](https://ifrsconnect.com/changelog
 
 ## 27 December 2026
 
+- For a lease in pounds or euros, the Excel workbook can now name the paragraphs of FRS 102 (UK and Ireland) instead of IFRS 16. The figures are the same calculation. Both free UK examples show it.
 - Rent can now be paid every six months.
 - A landlord’s contribution received later in the lease no longer stops most of these leases from being bought as a workbook.
 - When a lease with yearly rent amounts and an index review is made longer, the added years now follow the amounts you entered. Faults in the last day of a lease and in the rent days after a change are mended, and more leases can be bought as a workbook.
