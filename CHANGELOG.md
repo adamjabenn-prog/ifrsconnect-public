@@ -1,0 +1,30 @@
+# Recent changes to the calculator
+
+The newest changes first. [The full changelog](https://ifrsconnect.com/changelog) has every change and correction, with the details.
+
+## 27 December 2026
+
+- When a lease with yearly rent amounts and an index review is made longer, the added years now follow the amounts you entered. Faults in the last day of a lease and in the rent days after a change are mended, and more leases can be bought as a workbook.
+- Rent can fall on dates of its own: the usual English quarter days, the last day of the month, or the 1st of the month for a lease that starts later in the month.
+- A box for a lease that was already running when you move to the new FRS 102 rules or to IFRS 16.
+
+## 26 December 2026
+
+- An exit fee can now be agreed on the same day as a new rent or a change of space.
+- The Excel workbook now splits the liability at every year end, also before a rent review or a change.
+- The years now end in your month, not always in June.
+- The calculator offers 25 more currencies.
+
+## 25 December 2026
+
+- A change on the first day of a lease, and an exit fee paid at the end of January, are now counted correctly.
+
+## 24 December 2026
+
+- Leases changed more than once now carry each earlier change into the next one correctly.
+
+## 23 December 2026
+
+- An inflation review now takes effect on the date you enter, also when that date falls inside a rent period.
+- A lease reassessed to end at a tenant break, where buying the asset is reasonably certain, now asks whether you can still buy if you break.
+- The calculator now asks how rent is paid for days that no payment covers after a change, and which first payment date applies.

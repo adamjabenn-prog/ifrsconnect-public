@@ -1,29 +1,28 @@
-# Downloads
+# Finished example workbook
 
-Files here are served directly to visitors of [ifrsconnect.com](https://ifrsconnect.com). They are
-public on purpose. Treat anything in this folder as published.
+[IFRS-Connect-Example-Audit-Pack.xlsx](IFRS-Connect-Example-Audit-Pack.xlsx) is the workbook the calculator builds for one lease, so you can see exactly what you get before you buy one. It is the same file as on [ifrsconnect.com/ifrs-16-excel](https://ifrsconnect.com/ifrs-16-excel).
 
-## IFRS-Connect-Example-Audit-Pack.xlsx
+## The lease in it
 
-The full audit pack the calculator produces, generated from a worked example so anyone can see
-exactly what they get before signing up for anything.
+A six-year office lease in Australian dollars, 1 January 2026 to 31 December 2031.
 
-The lease it models: a five year head office lease, 1 January 2026 to 31 December 2030, £12,000
-per month in arrears, 6.00% discount rate, two rent free months from commencement, £3,500 of
-initial direct costs, and three CPI remeasurements (indexes 104, 107.2 and 110.5).
+| Input | Amount |
+| --- | ---: |
+| Rent, paid monthly in arrears | 8,000 |
+| Discount rate, a year | 5% |
+| Landlord's contribution, received on the first day | 30,000 |
+| Initial direct costs | 12,500 |
+| Residual value guarantee expected to be paid | 10,000 |
 
-21 sheets, including the liability and right of use schedules, an interest walkthrough, a
-depreciation walkthrough, journals, per modification reconciliations, a control register and an
-exceptions sheet.
+There are two index reviews, in January 2027 and January 2028. On 1 January 2029 the rent changes to 9,000 a month, at a revised discount rate of 7%.
 
-Every figure comes from the same deterministic engine that runs on the site. Nothing in it is
-typed by hand.
+| At the start | AUD |
+| --- | ---: |
+| Lease liability | 505,796.75 |
+| Right-of-use asset | 488,296.75 |
 
-### Keeping it current
+## The 12 sheets
 
-Regenerate with `node tools/generate-example-audit-pack.js` in the main repository, then copy the
-result here. **Do not let it drift**: this workbook was found five weeks stale in July 2026, built
-by an engine that had since had figure affecting corrections. A published example carrying
-superseded figures is worse than no example, because a reader has no way to tell.
+Summary, Journals, Journals by year, Lease liability, Right-of-use asset, Remeasurements, Inputs, Notes, Audit evidence, Interest check, Depreciation check and Checks. Every check in this workbook passes.
 
-`npm run verify:live-assets` checks that whatever the site links to actually downloads.
+[Calculate your own lease for free](https://ifrsconnect.com/ifrs16calculator)
