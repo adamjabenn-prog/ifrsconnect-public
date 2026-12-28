@@ -7,6 +7,9 @@ The newest changes first. [The full changelog](https://ifrsconnect.com/changelog
 - Beside your own result you now see the workbook’s year summary with your first year filled in, and the checks the workbook makes on itself.
 - The calculator’s scripts are much smaller, so the page is ready sooner on a phone.
 - The calculator page now shows about half a second sooner on a slow phone.
+- Seven country pages start with three boxes for your own lease: the payment, the months and the rate, in that country’s currency.
+- Every page has a new, calmer design: the figures of the worked example stand together in one plate, tables fit a phone, and the price stands beside the button.
+- More guides open with the answer.
 
 ## 27 December 2026
 
