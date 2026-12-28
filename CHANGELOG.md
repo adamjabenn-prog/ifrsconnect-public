@@ -4,6 +4,8 @@ The newest changes first. [The full changelog](https://ifrsconnect.com/changelog
 
 ## 29 December 2026
 
+- With Premium, the journals of all your leases come in one file: for a month, a financial year or between two dates, with your own account codes. It is a plain list (CSV) to import into accounting software, with an Excel copy to read.
+- [A security page](https://ifrsconnect.com/security): how you sign in, what is kept of a lease and for how long, where it runs, and what we do not have.
 - With Premium you can add up to 500 leases from one Excel or CSV list, or from pasted rows. Your own headings are matched. Whatever is missing or could mean two things is asked before a lease is added, and can be corrected on the screen.
 - An example list to try, an empty list to fill in, and a 27-second film show how it works.
 - Leases can be kept by client, and the totals follow the client you choose.
