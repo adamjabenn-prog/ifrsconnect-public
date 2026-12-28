@@ -4,6 +4,8 @@ The newest changes first. [The full changelog](https://ifrsconnect.com/changelog
 
 ## 29 December 2026
 
+- A list of leases no longer takes a weekly rent, in whatever words or language it is written, as a monthly one: such a lease is left out, and the page says why.
+- The terms say what AI assistants may do: read our pages and quote them with a link, and help you with your own workbooks. They may not run the calculator or collect its results.
 - When a file or a row of your list cannot be read, the page now says exactly why and what to change: a PDF, a picture, a password, an old Excel format, an empty file or a missing column.
 - With Premium, the journals of all your leases come in one file: for a month, a financial year or between two dates, with your own account codes. It is a plain list (CSV) to import into accounting software, with an Excel copy to read.
 - [A security page](https://ifrsconnect.com/security): how you sign in, what is kept of a lease and for how long, where it runs, and what we do not have.
