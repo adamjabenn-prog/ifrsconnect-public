@@ -2,6 +2,13 @@
 
 The newest changes first. [The full changelog](https://ifrsconnect.com/changelog) has every change and correction, with the details.
 
+## 29 December 2026
+
+- With Premium you can add up to 500 leases from one Excel or CSV list, or from pasted rows. Your own headings are matched. Whatever is missing or could mean two things is asked before a lease is added, and can be corrected on the screen.
+- An example list to try, an empty list to fill in, and a 27-second film show how it works.
+- Leases can be kept by client, and the totals follow the client you choose.
+- A page for UK accountancy firms: how a list of clients is worked out under FRS 102, and what to ask each client for.
+
 ## 28 December 2026
 
 - Eleven more pages open with a shop of their own, and 26 guides and country pages have new paintings inside. The Australian page says its answers in fewer words.
