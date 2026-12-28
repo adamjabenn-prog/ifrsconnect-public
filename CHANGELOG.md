@@ -4,6 +4,7 @@ The newest changes first. [The full changelog](https://ifrsconnect.com/changelog
 
 ## 28 December 2026
 
+- Eleven more pages open with a shop of their own, and 26 guides and country pages have new paintings inside. The Australian page says its answers in fewer words.
 - Above the price you now see your own workbook: the first month of its journals with your figures, and the names of its sheets.
 - The Excel guide starts with three boxes for your own lease.
 - Beside your own result you now see the workbook’s year summary with your first year filled in, and the checks the workbook makes on itself.
