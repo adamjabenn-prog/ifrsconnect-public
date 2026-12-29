@@ -2,9 +2,9 @@
 
 *Called IFRS Connect until 29 December 2026. Same calculator, same business, new name and address.*
 
-[Calculate a lease for free](https://theleasestudio.com/ifrs16calculator) · [See the sample Excel workbook](https://theleasestudio.com/ifrs-16-excel) · [Check the worked examples](https://theleasestudio.com/proof)
+[Calculate a lease for free](https://theleasestudio.com/lease-accounting-calculator) · [See the sample Excel workbook](https://theleasestudio.com/ifrs-16-excel) · [Check the worked examples](https://theleasestudio.com/proof)
 
-[![The Lease Studio lease calculator](https://theleasestudio.com/assets/share/ifrs16calculator.b2645e012e.jpg)](https://theleasestudio.com/ifrs16calculator)
+[![The Lease Studio lease calculator](https://theleasestudio.com/assets/share/ifrs16calculator.b2645e012e.jpg)](https://theleasestudio.com/lease-accounting-calculator)
 
 Enter your lease dates, rent, payment timing and discount rate. See the full lease liability schedule as you type, or the expense schedule for an exempt lease. You can switch between calendar month ends and lease periods without creating an account.
 

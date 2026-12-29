@@ -25,4 +25,4 @@ There are two index reviews, in January 2027 and January 2028. On 1 January 2029
 
 Summary, Journals, Journals by year, Lease liability, Right-of-use asset, Remeasurements, Inputs, Judgements, Notes, Audit evidence, Interest check, Depreciation check and Checks. Every check in this workbook passes.
 
-[Calculate your own lease for free](https://theleasestudio.com/ifrs16calculator)
+[Calculate your own lease for free](https://theleasestudio.com/lease-accounting-calculator)
