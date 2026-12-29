@@ -4,6 +4,7 @@ The newest changes first. [The full changelog](https://ifrsconnect.com/changelog
 
 ## 29 December 2026
 
+- Four pages have a new painting at the top: the changelog, the privacy policy, the refund policy and [IFRS 16 around the world](https://ifrsconnect.com/ifrs-16-around-the-world). All pages together are lighter to load than before.
 - A list of leases no longer takes a weekly rent, in whatever words or language it is written, as a monthly one: such a lease is left out, and the page says why.
 - The terms say what AI assistants may do: read our pages and quote them with a link, and help you with your own workbooks. They may not run the calculator or collect its results.
 - When a file or a row of your list cannot be read, the page now says exactly why and what to change: a PDF, a picture, a password, an old Excel format, an empty file or a missing column.
