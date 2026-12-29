@@ -1,6 +1,6 @@
 # Finished example workbook
 
-[IFRS-Connect-Example-Audit-Pack.xlsx](IFRS-Connect-Example-Audit-Pack.xlsx) is the workbook the calculator builds for one lease, so you can see exactly what you get before you buy one. It is the same file as on [ifrsconnect.com/ifrs-16-excel](https://ifrsconnect.com/ifrs-16-excel).
+[The-Lease-Studio-Example-Audit-Pack.xlsx](The-Lease-Studio-Example-Audit-Pack.xlsx) is the workbook the calculator builds for one lease, so you can see exactly what you get before you buy one. It is the same file as on [theleasestudio.com/ifrs-16-excel](https://theleasestudio.com/ifrs-16-excel).
 
 ## The lease in it
 
@@ -21,8 +21,8 @@ There are two index reviews, in January 2027 and January 2028. On 1 January 2029
 | Lease liability | 505,796.75 |
 | Right-of-use asset | 488,296.75 |
 
-## The 12 sheets
+## The 13 sheets
 
-Summary, Journals, Journals by year, Lease liability, Right-of-use asset, Remeasurements, Inputs, Notes, Audit evidence, Interest check, Depreciation check and Checks. Every check in this workbook passes.
+Summary, Journals, Journals by year, Lease liability, Right-of-use asset, Remeasurements, Inputs, Judgements, Notes, Audit evidence, Interest check, Depreciation check and Checks. Every check in this workbook passes.
 
-[Calculate your own lease for free](https://ifrsconnect.com/ifrs16calculator)
+[Calculate your own lease for free](https://theleasestudio.com/ifrs16calculator)

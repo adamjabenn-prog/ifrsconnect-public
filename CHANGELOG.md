@@ -1,15 +1,20 @@
 # Recent changes to the calculator
 
-The newest changes first. [The full changelog](https://ifrsconnect.com/changelog) has every change and correction, with the details.
+The newest changes first. [The full changelog](https://theleasestudio.com/changelog) has every change and correction, with the details.
 
 ## 29 December 2026
 
-- Four pages have a new painting at the top: the changelog, the privacy policy, the refund policy and [IFRS 16 around the world](https://ifrsconnect.com/ifrs-16-around-the-world). All pages together are lighter to load than before.
+- IFRS Connect is now called The Lease Studio, at [theleasestudio.com](https://theleasestudio.com). The calculator, your account and the business behind it are the same. Every old link leads to the same page at the new address.
+- The year-end note for FRS 102 follows the paragraphs of that standard, with this year beside last year and a working of what the first year under the new lease rules does to profit. [See a finished lease note](https://theleasestudio.com/frs-102-lease-note-example).
+- The year-end note can now be made for a lease that was changed on its very first day.
+- Every workbook has a Judgements sheet: the choices you made for the lease, in one place. No figure changes.
+- Two new UK guides: [the discount rate under FRS 102](https://theleasestudio.com/frs-102-discount-rate) and [FRS 102 lease journal entries](https://theleasestudio.com/frs-102-lease-journal-entries).
+- Four pages have a new painting at the top: the changelog, the privacy policy, the refund policy and [IFRS 16 around the world](https://theleasestudio.com/ifrs-16-around-the-world). All pages together are lighter to load than before.
 - A list of leases no longer takes a weekly rent, in whatever words or language it is written, as a monthly one: such a lease is left out, and the page says why.
 - The terms say what AI assistants may do: read our pages and quote them with a link, and help you with your own workbooks. They may not run the calculator or collect its results.
 - When a file or a row of your list cannot be read, the page now says exactly why and what to change: a PDF, a picture, a password, an old Excel format, an empty file or a missing column.
 - With Premium, the journals of all your leases come in one file: for a month, a financial year or between two dates, with your own account codes. It is a plain list (CSV) to import into accounting software, with an Excel copy to read.
-- [A security page](https://ifrsconnect.com/security): how you sign in, what is kept of a lease and for how long, where it runs, and what we do not have.
+- [A security page](https://theleasestudio.com/security): how you sign in, what is kept of a lease and for how long, where it runs, and what we do not have.
 - With Premium you can add up to 500 leases from one Excel or CSV list, or from pasted rows. Your own headings are matched. Whatever is missing or could mean two things is asked before a lease is added, and can be corrected on the screen.
 - An example list to try, an empty list to fill in, and a 27-second film show how it works.
 - Leases can be kept by client, and the totals follow the client you choose.
